@@ -20,8 +20,8 @@ const translations = {
     "en": "Download ↗"
   },
   "release": {
-    "ru": "LUMORA TV PLAYER 1.3.74 · ДЛЯ ANDROID",
-    "en": "LUMORA TV PLAYER 1.3.74 · FOR ANDROID"
+    "ru": "LUMORA TV PLAYER 1.3.89 · ДЛЯ ANDROID",
+    "en": "LUMORA TV PLAYER 1.3.89 · FOR ANDROID"
   },
   "headline": {
     "ru": "Твой экран.<br><em>Твои правила.</em>",

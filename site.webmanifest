@@ -3,12 +3,12 @@
   "short_name": "Lumora TV",
   "start_url": "./",
   "display": "browser",
-  "background_color": "#070d21",
-  "theme_color": "#070d21",
+  "background_color": "#080e15",
+  "theme_color": "#080e15",
   "icons": [
     {
       "src": "assets/lumora-icon.png",
-      "sizes": "any",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }
